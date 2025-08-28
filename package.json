@@ -1,0 +1,43 @@
+{
+  "name": "skillbridge",
+  "version": "1.0.0",
+  "description": "A platform connecting skilled professionals with customers",
+  "main": "server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "client": "cd frontend && npm start",
+    "mobile": "cd mobile && npx react-native start",
+    "install-all": "npm install && cd frontend && npm install && cd ../mobile && npm install",
+    "dev-all": "concurrently \"npm run dev\" \"npm run client\""
+  },
+  "keywords": [
+    "skills",
+    "marketplace",
+    "react",
+    "react-native",
+    "nodejs"
+  ],
+  "author": "SkillBridge Team",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cloudinary": "^1.41.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "express-rate-limit": "^6.11.2",
+    "express-validator": "^7.2.1",
+    "helmet": "^7.2.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^7.8.7",
+    "multer": "^1.4.5-lts.1",
+    "nodemailer": "^6.10.1",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0",
+    "nodemon": "^3.0.1"
+  }
+}
+
